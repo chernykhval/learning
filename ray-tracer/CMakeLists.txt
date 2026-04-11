@@ -10,4 +10,6 @@ add_executable(ray_tracer main.cc
         hittable.h
         sphere.h
         hittable_list.h
-        hittable_list.h)
+        hittable_list.h
+        rtweekend.h
+        interval.h)
