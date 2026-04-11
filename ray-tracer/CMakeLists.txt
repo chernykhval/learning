@@ -8,4 +8,6 @@ add_executable(ray_tracer main.cc
         color.h
         ray.h
         hittable.h
-        sphere.h)
+        sphere.h
+        hittable_list.h
+        hittable_list.h)
