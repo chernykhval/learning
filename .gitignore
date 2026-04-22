@@ -43,3 +43,9 @@
 .idea/
 build/
 *.ppm
+
+# Doxygen generated docs
+**/docs/
+
+# Claude Code local config
+.claude/settings.local.json

@@ -7,9 +7,13 @@
 
 class camera {
  public:
-    double aspect_ratio = 1.0;
-    int    image_width  = 100;
+    double aspect_ratio = 1.0; ///< Соотношение сторон экрана камеры
+    int    image_width  = 100; ///< Ширина экрана камеры
 
+    /**
+    * @brief Рендер изображения
+    * @param [in] world Объект сцены который рендерится
+    */
     void render(const hittable& world) {
         initialize();
 
@@ -31,12 +35,13 @@ class camera {
     }
 
  private:
-    int    image_height;   // Rendered image height
+    int    image_height;   ///< Rendered image height
     point3 center;         // Camera center
     point3 pixel00_loc;    // Location of pixel 0, 0
     vec3   pixel_delta_u;  // Offset to pixel to the right
     vec3   pixel_delta_v;  // Offset to pixel below
 
+    /// @brief Настройка камеры
     void initialize() {
         image_height = int(image_width / aspect_ratio);
         image_height = (image_height < 1) ? 1 : image_height;
